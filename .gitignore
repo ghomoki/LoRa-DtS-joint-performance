@@ -4,12 +4,16 @@ literature/
 references_code/
 figures/
 *.pdf
+!/Homoki_Bang_APISAT2026_paper.pdf
+!/Homoki_Bang_APISAT2026_poster.pdf
 matlab/scripts/**/*_diag.m
 
 # MATLAB
 *.asv
 
 # Python
+venv/
+.venv/
 __pycache__/
 *.pyc
 .pytest_cache/

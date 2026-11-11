@@ -1,6 +1,8 @@
 # Trading Range for Throughput: Joint Channel Modeling and Design Space Exploration for LoRa Direct-to-Satellite Links
 
-This repository contains the source code and an interactive companion web app for the paper by Gergely Homoki and Hyochoong Bang for The 17th Asia-Pacific International Symposium on Aerospace Technology (APISAT 2026), to be published on J-STAGE. (DOI link and citation to be provided after publication.)
+This repository contains the source code and an interactive companion web app for the paper by Gergely Homoki and Hyochoong Bang, presented at The 17th Asia-Pacific International Symposium on Aerospace Technology (APISAT 2026) and to be published in Transactions of the Japan Society for Aeronautical and Space Sciences, Aerospace Technology Japan. (DOI link and citation to be provided after publication.)
+
+The [paper](Homoki_Bang_APISAT2026_paper.pdf) and the [conference poster](Homoki_Bang_APISAT2026_poster.pdf) are included in this repository.
 
 The companion web app, allowing for LoRa DtS link analysis with parameters different from those used in the paper, is available at [https://ghomoki.github.io/LoRa-DtS-joint-performance/](https://ghomoki.github.io/LoRa-DtS-joint-performance/).
 
@@ -60,4 +62,4 @@ This research was supported by the Space-K BIG Project Program funded by the Kor
 
 ## License
 
-[MIT](LICENSE)
+The code is licensed under [MIT](LICENSE). The paper and poster are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with copyright retained by the authors.
