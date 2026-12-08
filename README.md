@@ -56,9 +56,11 @@ The default parameter values are those used in the paper, but they may be change
 * `python/`: Python port of the model, used by the web app.
 * `webapp/`: the Streamlit web app.
 
-## Acknowledgment
+## Acknowledgments
 
 This research was supported by the Space-K BIG Project Program funded by the Korea AeroSpace Administration (KASA) (Grant No. RS-2025-16063273).
+
+This work began as a course research project in EE50022 Communication Theory at KAIST. The author thanks Prof. Jinseok Choi of the School of Electrical Engineering, KAIST, for his valuable feedback during the course.
 
 ## License
 
